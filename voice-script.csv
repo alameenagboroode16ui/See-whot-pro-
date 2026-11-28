@@ -1,0 +1,53 @@
+﻿voice (folder name),language,key,when it plays,line to record,MALE file name,FEMALE file name
+english,English,start,Game starts,Game started!,start-m.mp3,start-f.mp3
+english,English,turn,It is your turn,Your Turn!,turn-m.mp3,turn-f.mp3
+english,English,p2,Someone plays 2 (Pick Two),Pick Two!,p2-m.mp3,p2-f.mp3
+english,English,p3,Someone plays 5 (Pick Three),Pick Three!,p3-m.mp3,p3-f.mp3
+english,English,hold,"YOU play 8 (Hold On, you play again)",Hold On!,hold-m.mp3,hold-f.mp3
+english,English,susp,OPPONENT plays 8 (you are suspended),Suspension!,susp-m.mp3,susp-f.mp3
+english,English,mkt,Someone plays 14 (General Market),General Market!,mkt-m.mp3,mkt-f.mp3
+english,English,whot,Someone plays WHOT (choose shape),Whot! Choose Shape!,whot-m.mp3,whot-f.mp3
+english,English,win,You win,You Win!,win-m.mp3,win-f.mp3
+english,English,lose,You lose,You Lose!,lose-m.mp3,lose-f.mp3
+pidgin,Warri Pidgin,start,Game starts,See Whot Don Start! Good Luck!,start-m.mp3,start-f.mp3
+pidgin,Warri Pidgin,turn,It is your turn,Na Your Turn!,turn-m.mp3,turn-f.mp3
+pidgin,Warri Pidgin,opp,Opponent plays a normal card,Opponent Don Play!,opp-m.mp3,opp-f.mp3
+pidgin,Warri Pidgin,p2,Someone plays 2 (Pick Two),Collect Two Jare!,p2-m.mp3,p2-f.mp3
+pidgin,Warri Pidgin,p3,Someone plays 5 (Pick Three),Collect Three Jare!,p3-m.mp3,p3-f.mp3
+pidgin,Warri Pidgin,hold,"YOU play 8 (Hold On, you play again)",Hold On Jare! Play Again!,hold-m.mp3,hold-f.mp3
+pidgin,Warri Pidgin,susp,OPPONENT plays 8 (you are suspended),You Don Suspend Am! Wait Small Jare!,susp-m.mp3,susp-f.mp3
+pidgin,Warri Pidgin,mkt,Someone plays 14 (General Market),Go To Market Jare!,mkt-m.mp3,mkt-f.mp3
+pidgin,Warri Pidgin,whot,Someone plays WHOT (choose shape),Whot! Choose Shape Jare!,whot-m.mp3,whot-f.mp3
+pidgin,Warri Pidgin,draw,You draw a card,You Don Draw Card!,draw-m.mp3,draw-f.mp3
+pidgin,Warri Pidgin,win,You win,You Don Win! Omo You Too Much!,win-m.mp3,win-f.mp3
+pidgin,Warri Pidgin,lose,You lose,"Omo You Lose, Try Again Jare!",lose-m.mp3,lose-f.mp3
+yoruba,Yoruba,start,Game starts,See Whot Ti Bẹrẹ! Orire!,start-m.mp3,start-f.mp3
+yoruba,Yoruba,turn,It is your turn,Okan Re Ni! Ti Owo Re!,turn-m.mp3,turn-f.mp3
+yoruba,Yoruba,p2,Someone plays 2 (Pick Two),Gba Meji Jare!,p2-m.mp3,p2-f.mp3
+yoruba,Yoruba,p3,Someone plays 5 (Pick Three),Gba Meta Jare!,p3-m.mp3,p3-f.mp3
+yoruba,Yoruba,hold,"YOU play 8 (Hold On, you play again)",Duro Jare! Tun Fi Owo Kan!,hold-m.mp3,hold-f.mp3
+yoruba,Yoruba,susp,OPPONENT plays 8 (you are suspended),A Ti Da O Duro! Duro Die!,susp-m.mp3,susp-f.mp3
+yoruba,Yoruba,mkt,Someone plays 14 (General Market),Lo Si Oja Jare!,mkt-m.mp3,mkt-f.mp3
+yoruba,Yoruba,whot,Someone plays WHOT (choose shape),Whot! Yan Apẹrẹ Jare!,whot-m.mp3,whot-f.mp3
+yoruba,Yoruba,win,You win,O Bori! O Dara Pupo!,win-m.mp3,win-f.mp3
+yoruba,Yoruba,lose,You lose,"O Padà, Tun Gbiyanju Jare!",lose-m.mp3,lose-f.mp3
+igbo,Igbo,start,Game starts,See Whot Amalitelal! Chioma!,start-m.mp3,start-f.mp3
+igbo,Igbo,turn,It is your turn,Ọ Bụ Oge Gị! Gwuo!,turn-m.mp3,turn-f.mp3
+igbo,Igbo,p2,Someone plays 2 (Pick Two),Were Abụọ Jare!,p2-m.mp3,p2-f.mp3
+igbo,Igbo,p3,Someone plays 5 (Pick Three),Were Atọ Jare!,p3-m.mp3,p3-f.mp3
+igbo,Igbo,hold,"YOU play 8 (Hold On, you play again)",Chere Jare! Gwuo Ọzọ!,hold-m.mp3,hold-f.mp3
+igbo,Igbo,susp,OPPONENT plays 8 (you are suspended),A Kwụsịla Gị! Chere Obere!,susp-m.mp3,susp-f.mp3
+igbo,Igbo,mkt,Someone plays 14 (General Market),Gaa Ahịa Jare!,mkt-m.mp3,mkt-f.mp3
+igbo,Igbo,whot,Someone plays WHOT (choose shape),Whot! Họrọ Ụdị Jare!,whot-m.mp3,whot-f.mp3
+igbo,Igbo,win,You win,I Meriela! Ị Dị Egwu!,win-m.mp3,win-f.mp3
+igbo,Igbo,lose,You lose,"I Furu Efu, Nwaa Ọzọ Jare!",lose-m.mp3,lose-f.mp3
+hausa,Hausa,start,Game starts,See Whot Ya Fara! Sa'a!,start-m.mp3,start-f.mp3
+hausa,Hausa,turn,It is your turn,Yanzu Naka Ne! Yi Wasa!,turn-m.mp3,turn-f.mp3
+hausa,Hausa,p2,Someone plays 2 (Pick Two),Dauki Biyu Jare!,p2-m.mp3,p2-f.mp3
+hausa,Hausa,p3,Someone plays 5 (Pick Three),Dauki Uku Jare!,p3-m.mp3,p3-f.mp3
+hausa,Hausa,hold,"YOU play 8 (Hold On, you play again)",Tsaya Jare! Ka Yi Wasa!,hold-m.mp3,hold-f.mp3
+hausa,Hausa,susp,OPPONENT plays 8 (you are suspended),An Dakatar Da Kai! Jira Kadang!,susp-m.mp3,susp-f.mp3
+hausa,Hausa,mkt,Someone plays 14 (General Market),Je Kasuwa Jare!,mkt-m.mp3,mkt-f.mp3
+hausa,Hausa,whot,Someone plays WHOT (choose shape),Whot! Zabi Siffa Jare!,whot-m.mp3,whot-f.mp3
+hausa,Hausa,win,You win,Ka Yi Nasara! Ka Yi Kokari!,win-m.mp3,win-f.mp3
+hausa,Hausa,lose,You lose,"Ka Yi Rasa, Sake Gwadawa Jare!",lose-m.mp3,lose-f.mp3
