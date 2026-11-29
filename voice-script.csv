@@ -1,0 +1,56 @@
+﻿voice (folder name),language,key,when it plays,line to record,MALE file name,FEMALE file name,OR one voice: file name
+english,English,hold,Card 1 is played (Hold On),Hold On,hold-m.mp3,hold-f.mp3,hold-on.mp3
+english,English,p2,Card 2 is played (Pick Two),Pick Two,p2-m.mp3,p2-f.mp3,pick-two.mp3
+english,English,p3,Card 5 is played (Pick Three),Pick Three,p3-m.mp3,p3-f.mp3,pick-three.mp3
+english,English,mkt,Card 14 is played (General Market),General Market,mkt-m.mp3,mkt-f.mp3,general-market.mp3
+english,English,want-star,Card 20 is played (shape: Star),"I Want, Star",want-star-m.mp3,want-star-f.mp3,i-want-star.mp3
+english,English,want-circle,Card 20 is played (shape: Circle),"I Want, Circle",want-circle-m.mp3,want-circle-f.mp3,i-want-circle.mp3
+english,English,want-square,Card 20 is played (shape: Square),"I Want, Square",want-square-m.mp3,want-square-f.mp3,i-want-square.mp3
+english,English,want-cross,Card 20 is played (shape: Cross),"I Want, Cross",want-cross-m.mp3,want-cross-f.mp3,i-want-cross.mp3
+english,English,want-triangle,Card 20 is played (shape: Triangle),"I Want, Triangle",want-triangle-m.mp3,want-triangle-f.mp3,i-want-triangle.mp3
+english,English,win,You win / finish 1st,I Won,win-m.mp3,win-f.mp3,i-won.mp3
+english,English,lose,You lose,You Lose,lose-m.mp3,lose-f.mp3,you-lose.mp3
+pidgin,Warri Pidgin,hold,Card 1 is played (Hold On),Hold On,hold-m.mp3,hold-f.mp3,hold-on.mp3
+pidgin,Warri Pidgin,p2,Card 2 is played (Pick Two),Carry Two,p2-m.mp3,p2-f.mp3,carry-two.mp3
+pidgin,Warri Pidgin,p3,Card 5 is played (Pick Three),Carry Three,p3-m.mp3,p3-f.mp3,carry-three.mp3
+pidgin,Warri Pidgin,mkt,Card 14 is played (General Market),Go Market Jor,mkt-m.mp3,mkt-f.mp3,go-market-jor.mp3
+pidgin,Warri Pidgin,want-star,Card 20 is played (shape: Star),"I Want, Star",want-star-m.mp3,want-star-f.mp3,i-want-star.mp3
+pidgin,Warri Pidgin,want-circle,Card 20 is played (shape: Circle),"I Want, Circle",want-circle-m.mp3,want-circle-f.mp3,i-want-circle.mp3
+pidgin,Warri Pidgin,want-square,Card 20 is played (shape: Square),"I Want, Square",want-square-m.mp3,want-square-f.mp3,i-want-square.mp3
+pidgin,Warri Pidgin,want-cross,Card 20 is played (shape: Cross),"I Want, Cross",want-cross-m.mp3,want-cross-f.mp3,i-want-cross.mp3
+pidgin,Warri Pidgin,want-triangle,Card 20 is played (shape: Triangle),"I Want, Triangle",want-triangle-m.mp3,want-triangle-f.mp3,i-want-triangle.mp3
+pidgin,Warri Pidgin,win,You win / finish 1st,Na Me Dey Always Turn Up,win-m.mp3,win-f.mp3,na-me-dey-always-turn-up.mp3
+pidgin,Warri Pidgin,lose,You lose,Bomboclat,lose-m.mp3,lose-f.mp3,bomboclat.mp3
+yoruba,Yoruba,hold,Card 1 is played (Hold On),Dúró,hold-m.mp3,hold-f.mp3,duro.mp3
+yoruba,Yoruba,p2,Card 2 is played (Pick Two),Gba Méjì,p2-m.mp3,p2-f.mp3,gba-meji.mp3
+yoruba,Yoruba,p3,Card 5 is played (Pick Three),Gba Mẹ́ta,p3-m.mp3,p3-f.mp3,gba-meta.mp3
+yoruba,Yoruba,mkt,Card 14 is played (General Market),Ọjà Gbogbo,mkt-m.mp3,mkt-f.mp3,oja-gbogbo.mp3
+yoruba,Yoruba,want-star,Card 20 is played (shape: Star),"Mo Fẹ́, Star",want-star-m.mp3,want-star-f.mp3,mo-fe-star.mp3
+yoruba,Yoruba,want-circle,Card 20 is played (shape: Circle),"Mo Fẹ́, Circle",want-circle-m.mp3,want-circle-f.mp3,mo-fe-circle.mp3
+yoruba,Yoruba,want-square,Card 20 is played (shape: Square),"Mo Fẹ́, Square",want-square-m.mp3,want-square-f.mp3,mo-fe-square.mp3
+yoruba,Yoruba,want-cross,Card 20 is played (shape: Cross),"Mo Fẹ́, Cross",want-cross-m.mp3,want-cross-f.mp3,mo-fe-cross.mp3
+yoruba,Yoruba,want-triangle,Card 20 is played (shape: Triangle),"Mo Fẹ́, Triangle",want-triangle-m.mp3,want-triangle-f.mp3,mo-fe-triangle.mp3
+yoruba,Yoruba,win,You win / finish 1st,Mo Ti Borí,win-m.mp3,win-f.mp3,mo-ti-bori.mp3
+yoruba,Yoruba,lose,You lose,Ó Pàdánù,lose-m.mp3,lose-f.mp3,o-padanu.mp3
+hausa,Hausa,hold,Card 1 is played (Hold On),Dakata,hold-m.mp3,hold-f.mp3,dakata.mp3
+hausa,Hausa,p2,Card 2 is played (Pick Two),Ɗauki Biyu,p2-m.mp3,p2-f.mp3,dauki-biyu.mp3
+hausa,Hausa,p3,Card 5 is played (Pick Three),Ɗauki Uku,p3-m.mp3,p3-f.mp3,dauki-uku.mp3
+hausa,Hausa,mkt,Card 14 is played (General Market),Kasuwa Gabaɗaya,mkt-m.mp3,mkt-f.mp3,kasuwa-gabadaya.mp3
+hausa,Hausa,want-star,Card 20 is played (shape: Star),"Ina So, Star",want-star-m.mp3,want-star-f.mp3,ina-so-star.mp3
+hausa,Hausa,want-circle,Card 20 is played (shape: Circle),"Ina So, Circle",want-circle-m.mp3,want-circle-f.mp3,ina-so-circle.mp3
+hausa,Hausa,want-square,Card 20 is played (shape: Square),"Ina So, Square",want-square-m.mp3,want-square-f.mp3,ina-so-square.mp3
+hausa,Hausa,want-cross,Card 20 is played (shape: Cross),"Ina So, Cross",want-cross-m.mp3,want-cross-f.mp3,ina-so-cross.mp3
+hausa,Hausa,want-triangle,Card 20 is played (shape: Triangle),"Ina So, Triangle",want-triangle-m.mp3,want-triangle-f.mp3,ina-so-triangle.mp3
+hausa,Hausa,win,You win / finish 1st,Na Yi Nasara,win-m.mp3,win-f.mp3,na-yi-nasara.mp3
+hausa,Hausa,lose,You lose,Ka Sha Kashi,lose-m.mp3,lose-f.mp3,ka-sha-kashi.mp3
+igbo,Igbo,hold,Card 1 is played (Hold On),Chere,hold-m.mp3,hold-f.mp3,chere.mp3
+igbo,Igbo,p2,Card 2 is played (Pick Two),Were Abụọ,p2-m.mp3,p2-f.mp3,were-abuo.mp3
+igbo,Igbo,p3,Card 5 is played (Pick Three),Were Atọ,p3-m.mp3,p3-f.mp3,were-ato.mp3
+igbo,Igbo,mkt,Card 14 is played (General Market),Ahịa Izugbe,mkt-m.mp3,mkt-f.mp3,ahia-izugbe.mp3
+igbo,Igbo,want-star,Card 20 is played (shape: Star),"Achọrọm, Star",want-star-m.mp3,want-star-f.mp3,achorom-star.mp3
+igbo,Igbo,want-circle,Card 20 is played (shape: Circle),"Achọrọm, Circle",want-circle-m.mp3,want-circle-f.mp3,achorom-circle.mp3
+igbo,Igbo,want-square,Card 20 is played (shape: Square),"Achọrọm, Square",want-square-m.mp3,want-square-f.mp3,achorom-square.mp3
+igbo,Igbo,want-cross,Card 20 is played (shape: Cross),"Achọrọm, Cross",want-cross-m.mp3,want-cross-f.mp3,achorom-cross.mp3
+igbo,Igbo,want-triangle,Card 20 is played (shape: Triangle),"Achọrọm, Triangle",want-triangle-m.mp3,want-triangle-f.mp3,achorom-triangle.mp3
+igbo,Igbo,win,You win / finish 1st,E Meri M,win-m.mp3,win-f.mp3,e-meri-m.mp3
+igbo,Igbo,lose,You lose,Ị Furu,lose-m.mp3,lose-f.mp3,i-furu.mp3
