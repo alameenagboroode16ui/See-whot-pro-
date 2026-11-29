@@ -9,7 +9,7 @@ const online={},rooms={},ur={},QS={2:[],3:[],4:[]},QT={2:null,3:null,4:null};
 const pub=u=>({name:u.name,id:u.id,avatar:u.avatar,games:u.games,wins:u.wins,streak:u.streak,best:u.best,level:1+Math.floor(u.wins/5),online:!!online[key(u.name)]});
 const to=(k,e,d)=>online[k]&&io.to(online[k]).emit(e,d);
 const tok=k=>{const t=crypto.randomBytes(24).toString('hex');DB.tokens[t]=k;save();return t};
-app.use(express.json({limit:'3mb'}));app.use(express.urlencoded({extended:false}));app.use(express.static(path.join(__dirname,'public_index.html)));
+app.use(express.json({limit:'3mb'}));app.use(express.urlencoded({extended:false}));app.use(express.static(path.join(__dirname,'index.html)));
 // ---- Payments: the APP auto-approves (no admin) ----
 const PLANS={monthly:{amt:2000,days:30},yearly:{amt:35000,days:365},media:{amt:500,days:0}};DB.pay=DB.pay||[];DB.chats=DB.chats||{};
 const esc=x=>String(x).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
