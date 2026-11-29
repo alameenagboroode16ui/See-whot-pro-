@@ -1,5 +1,5 @@
 const express=require('express'),http=require('http'),fs=require('fs'),path=require('path'),crypto=require('crypto');
-const {Server}=require('socket.io'),W=require('./public/whot.js');
+const {Server}=require('socket.io'),W=require('./whot.js');
 const app=express(),srv=http.createServer(app),io=new Server(srv,{maxHttpBufferSize:12e6}),F=path.join(__dirname,'data.json');
 let DB={users:{},tokens:{},next:10000};try{DB=JSON.parse(fs.readFileSync(F))}catch(e){}
 const save=()=>fs.writeFile(F,JSON.stringify(DB),()=>{});
