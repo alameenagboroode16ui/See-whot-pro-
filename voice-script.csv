@@ -1,0 +1,42 @@
+﻿voice (folder name),language,key,when it plays,line to record,MALE file name,FEMALE file name
+english,English,start,Game starts,Game started!,start-m.mp3,start-f.mp3
+english,English,p2,Someone plays 2 (Pick Two),Pick Two!,p2-m.mp3,p2-f.mp3
+english,English,p3,Someone plays 5 (Pick Three),Pick Three!,p3-m.mp3,p3-f.mp3
+english,English,hold,Someone plays 1 (Hold On),Hold On!,hold-m.mp3,hold-f.mp3
+english,English,susp,Someone plays 8 (Suspension),Suspension!,susp-m.mp3,susp-f.mp3
+english,English,mkt,Someone plays 14 (General Market),General Market!,mkt-m.mp3,mkt-f.mp3
+english,English,win,You win,You Win!,win-m.mp3,win-f.mp3
+english,English,lose,You lose,You Lose!,lose-m.mp3,lose-f.mp3
+pidgin,Warri Pidgin,start,Game starts,See Whot Don Start! Good Luck!,start-m.mp3,start-f.mp3
+pidgin,Warri Pidgin,p2,Someone plays 2 (Pick Two),Collect Two Jare!,p2-m.mp3,p2-f.mp3
+pidgin,Warri Pidgin,p3,Someone plays 5 (Pick Three),Collect Three Jare!,p3-m.mp3,p3-f.mp3
+pidgin,Warri Pidgin,hold,Someone plays 1 (Hold On),Hold On Jare! Play Again!,hold-m.mp3,hold-f.mp3
+pidgin,Warri Pidgin,susp,Someone plays 8 (Suspension),You Don Suspend Am! Wait Small Jare!,susp-m.mp3,susp-f.mp3
+pidgin,Warri Pidgin,mkt,Someone plays 14 (General Market),Go To Market Jare!,mkt-m.mp3,mkt-f.mp3
+pidgin,Warri Pidgin,draw,You draw a card,You Don Draw Card!,draw-m.mp3,draw-f.mp3
+pidgin,Warri Pidgin,win,You win,You Don Win! Omo You Too Much!,win-m.mp3,win-f.mp3
+pidgin,Warri Pidgin,lose,You lose,"Omo You Lose, Try Again Jare!",lose-m.mp3,lose-f.mp3
+yoruba,Yoruba,start,Game starts,See Whot Ti Bẹ̀rẹ̀! Oríire!,start-m.mp3,start-f.mp3
+yoruba,Yoruba,p2,Someone plays 2 (Pick Two),Gba Méjì Jàre!,p2-m.mp3,p2-f.mp3
+yoruba,Yoruba,p3,Someone plays 5 (Pick Three),Gba Mẹ́ta Jàre!,p3-m.mp3,p3-f.mp3
+yoruba,Yoruba,hold,Someone plays 1 (Hold On),Dúró Jàre! Tún Ṣeré Lẹ́ẹ̀kan Sí!,hold-m.mp3,hold-f.mp3
+yoruba,Yoruba,susp,Someone plays 8 (Suspension),A Ti Dá Ọ Dúró! Dúró Díẹ̀!,susp-m.mp3,susp-f.mp3
+yoruba,Yoruba,mkt,Someone plays 14 (General Market),Lọ Sí Ọjà Jàre!,mkt-m.mp3,mkt-f.mp3
+yoruba,Yoruba,win,You win,Ó Borí! Ó Dára Púpọ̀!,win-m.mp3,win-f.mp3
+yoruba,Yoruba,lose,You lose,"Ó Pàdánù, Tún Gbìyànjú Jàre!",lose-m.mp3,lose-f.mp3
+igbo,Igbo,start,Game starts,See Whot Amalitela! Chioma!,start-m.mp3,start-f.mp3
+igbo,Igbo,p2,Someone plays 2 (Pick Two),Were Abụọ Jare!,p2-m.mp3,p2-f.mp3
+igbo,Igbo,p3,Someone plays 5 (Pick Three),Were Atọ Jare!,p3-m.mp3,p3-f.mp3
+igbo,Igbo,hold,Someone plays 1 (Hold On),Chere Jare! Ọ Bụ Gị Ọzọ!,hold-m.mp3,hold-f.mp3
+igbo,Igbo,susp,Someone plays 8 (Suspension),A Kwụsịrị Gị! Chere Obere!,susp-m.mp3,susp-f.mp3
+igbo,Igbo,mkt,Someone plays 14 (General Market),Gaa Ahịa Jare!,mkt-m.mp3,mkt-f.mp3
+igbo,Igbo,win,You win,Ị Meriela! Ị Dị Egwu!,win-m.mp3,win-f.mp3
+igbo,Igbo,lose,You lose,Ị Daala! Nwaa Ọzọ Jare!,lose-m.mp3,lose-f.mp3
+hausa,Hausa,start,Game starts,See Whot Ya Fara! Saʼa!,start-m.mp3,start-f.mp3
+hausa,Hausa,p2,Someone plays 2 (Pick Two),Ɗauki Biyu Jare!,p2-m.mp3,p2-f.mp3
+hausa,Hausa,p3,Someone plays 5 (Pick Three),Ɗauki Uku Jare!,p3-m.mp3,p3-f.mp3
+hausa,Hausa,hold,Someone plays 1 (Hold On),Tsaya Jare! Sake Yin Wasa!,hold-m.mp3,hold-f.mp3
+hausa,Hausa,susp,Someone plays 8 (Suspension),An Dakatar Da Kai! Jira Ƙaɗan!,susp-m.mp3,susp-f.mp3
+hausa,Hausa,mkt,Someone plays 14 (General Market),Je Kasuwa Jare!,mkt-m.mp3,mkt-f.mp3
+hausa,Hausa,win,You win,Ka Yi Nasara! Ka Yi Ƙoƙari!,win-m.mp3,win-f.mp3
+hausa,Hausa,lose,You lose,"Ka Yi Asara, Sake Gwadawa Jare!",lose-m.mp3,lose-f.mp3
