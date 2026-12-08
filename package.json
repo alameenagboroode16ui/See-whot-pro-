@@ -1,0 +1,11 @@
+{
+  "name": "see-whot-pro",
+  "version": "2.0.0",
+  "description": "SEE WHOT PRO - Nigerian Whot card game: Computer (4 levels), online 2/3/4 players with smart AI fill, chat, stories, Paystack unlocks, offline Humanoid AI friend",
+  "main": "server.js",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "4.19.2", "socket.io": "4.7.5" },
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: see-whot-pro
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      # Keeps every player's login after each update (see PERMANENT-LOGINS.md). Paste the values in the Render dashboard.
+      - key: FIREBASE_DB_URL
+        sync: false
+      - key: FIREBASE_SECRET
+        sync: false
