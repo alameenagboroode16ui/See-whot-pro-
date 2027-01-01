@@ -1,0 +1,106 @@
+﻿voice (folder name),language,key,when it plays,line to record,MALE file name,FEMALE file name,OR one voice: file name
+english,English,hold,Card 1 (Hold On),Hold On,hold-m.mp3,hold-f.mp3,hold-on.mp3
+english,English,susp,Card 8 (Suspension),Suspension,susp-m.mp3,susp-f.mp3,suspension.mp3
+english,English,mkt,Card 14 (General Market),General Market,mkt-m.mp3,mkt-f.mp3,general-market.mp3
+english,English,last,Someone has 1 card left,Last Card,last-m.mp3,last-f.mp3,last-card.mp3
+english,English,want-star,Card 20 (shape: Star),"I Want, Star",want-star-m.mp3,want-star-f.mp3,i-want-star.mp3
+english,English,want-circle,Card 20 (shape: Circle),"I Want, Circle",want-circle-m.mp3,want-circle-f.mp3,i-want-circle.mp3
+english,English,want-square,Card 20 (shape: Square),"I Want, Square",want-square-m.mp3,want-square-f.mp3,i-want-square.mp3
+english,English,want-cross,Card 20 (shape: Cross),"I Want, Cross",want-cross-m.mp3,want-cross-f.mp3,i-want-cross.mp3
+english,English,want-triangle,Card 20 (shape: Triangle),"I Want, Triangle",want-triangle-m.mp3,want-triangle-f.mp3,i-want-triangle.mp3
+english,English,p2-2,Card 2 played - total to pick is 2,Pick Two,p2-2-m.mp3,p2-2-f.mp3,pick-two.mp3
+english,English,p2-4,Card 2 played - total to pick is 4,Pick Four,p2-4-m.mp3,p2-4-f.mp3,pick-four.mp3
+english,English,p2-6,Card 2 played - total to pick is 6,Pick Six,p2-6-m.mp3,p2-6-f.mp3,pick-six.mp3
+english,English,p2-8,Card 2 played - total to pick is 8,Pick Eight,p2-8-m.mp3,p2-8-f.mp3,pick-eight.mp3
+english,English,p2-10,Card 2 played - total to pick is 10,Pick Ten,p2-10-m.mp3,p2-10-f.mp3,pick-ten.mp3
+english,English,p2-12,Card 2 played - total to pick is 12,Pick Twelve,p2-12-m.mp3,p2-12-f.mp3,pick-twelve.mp3
+english,English,p5-3,Card 5 played - total to pick is 3,Pick Three,p5-3-m.mp3,p5-3-f.mp3,pick-three.mp3
+english,English,p5-6,Card 5 played - total to pick is 6,Pick Six,p5-6-m.mp3,p5-6-f.mp3,pick-six.mp3
+english,English,p5-9,Card 5 played - total to pick is 9,Pick Nine,p5-9-m.mp3,p5-9-f.mp3,pick-nine.mp3
+english,English,p5-12,Card 5 played - total to pick is 12,Pick Twelve,p5-12-m.mp3,p5-12-f.mp3,pick-twelve.mp3
+english,English,win,You win / finish 1st,I Won,win-m.mp3,win-f.mp3,i-won.mp3
+english,English,lose,You lose,You Lose,lose-m.mp3,lose-f.mp3,you-lose.mp3
+pidgin,Warri Pidgin,hold,Card 1 (Hold On),Hold On Jor,hold-m.mp3,hold-f.mp3,hold-on-jor.mp3
+pidgin,Warri Pidgin,susp,Card 8 (Suspension),Suspension,susp-m.mp3,susp-f.mp3,suspension.mp3
+pidgin,Warri Pidgin,mkt,Card 14 (General Market),Go Market Jor,mkt-m.mp3,mkt-f.mp3,go-market-jor.mp3
+pidgin,Warri Pidgin,last,Someone has 1 card left,Last Card,last-m.mp3,last-f.mp3,last-card.mp3
+pidgin,Warri Pidgin,want-star,Card 20 (shape: Star),I Want Star Jor,want-star-m.mp3,want-star-f.mp3,i-want-star-jor.mp3
+pidgin,Warri Pidgin,want-circle,Card 20 (shape: Circle),I Want Circle Jor,want-circle-m.mp3,want-circle-f.mp3,i-want-circle-jor.mp3
+pidgin,Warri Pidgin,want-square,Card 20 (shape: Square),I Want Square Jor,want-square-m.mp3,want-square-f.mp3,i-want-square-jor.mp3
+pidgin,Warri Pidgin,want-cross,Card 20 (shape: Cross),I Want Cross Jor,want-cross-m.mp3,want-cross-f.mp3,i-want-cross-jor.mp3
+pidgin,Warri Pidgin,want-triangle,Card 20 (shape: Triangle),I Want Triangle Jor,want-triangle-m.mp3,want-triangle-f.mp3,i-want-triangle-jor.mp3
+pidgin,Warri Pidgin,p2-2,Card 2 played - total to pick is 2,Pick Two Jor,p2-2-m.mp3,p2-2-f.mp3,pick-two-jor.mp3
+pidgin,Warri Pidgin,p2-4,Card 2 played - total to pick is 4,Carry Four Jor,p2-4-m.mp3,p2-4-f.mp3,carry-four-jor.mp3
+pidgin,Warri Pidgin,p2-6,Card 2 played - total to pick is 6,Collect Six Jor,p2-6-m.mp3,p2-6-f.mp3,collect-six-jor.mp3
+pidgin,Warri Pidgin,p2-8,Card 2 played - total to pick is 8,Pick Eight Jor,p2-8-m.mp3,p2-8-f.mp3,pick-eight-jor.mp3
+pidgin,Warri Pidgin,p2-10,Card 2 played - total to pick is 10,Carry Ten Jor,p2-10-m.mp3,p2-10-f.mp3,carry-ten-jor.mp3
+pidgin,Warri Pidgin,p2-12,Card 2 played - total to pick is 12,Collect Twelve Jor,p2-12-m.mp3,p2-12-f.mp3,collect-twelve-jor.mp3
+pidgin,Warri Pidgin,p5-3,Card 5 played - total to pick is 3,Carry Three Jor,p5-3-m.mp3,p5-3-f.mp3,carry-three-jor.mp3
+pidgin,Warri Pidgin,p5-6,Card 5 played - total to pick is 6,Carry Six Jor,p5-6-m.mp3,p5-6-f.mp3,carry-six-jor.mp3
+pidgin,Warri Pidgin,p5-9,Card 5 played - total to pick is 9,Collect Nine Jor,p5-9-m.mp3,p5-9-f.mp3,collect-nine-jor.mp3
+pidgin,Warri Pidgin,p5-12,Card 5 played - total to pick is 12,Carry Twelve Jor,p5-12-m.mp3,p5-12-f.mp3,carry-twelve-jor.mp3
+pidgin,Warri Pidgin,win,You win / finish 1st,Na Me Dey Always Turn Up Jor,win-m.mp3,win-f.mp3,na-me-dey-always-turn-up-jor.mp3
+pidgin,Warri Pidgin,lose,You lose,Bomboclat,lose-m.mp3,lose-f.mp3,bomboclat.mp3
+yoruba,Yoruba,hold,Card 1 (Hold On),Dúró,hold-m.mp3,hold-f.mp3,duro.mp3
+yoruba,Yoruba,susp,Card 8 (Suspension),Ìdádúró,susp-m.mp3,susp-f.mp3,idaduro.mp3
+yoruba,Yoruba,mkt,Card 14 (General Market),Ọjà Gbogbo,mkt-m.mp3,mkt-f.mp3,oja-gbogbo.mp3
+yoruba,Yoruba,last,Someone has 1 card left,Káàdì Ìkẹyìn,last-m.mp3,last-f.mp3,kaadi-ikeyin.mp3
+yoruba,Yoruba,want-star,Card 20 (shape: Star),"Mo Fẹ́, Star",want-star-m.mp3,want-star-f.mp3,mo-fe-star.mp3
+yoruba,Yoruba,want-circle,Card 20 (shape: Circle),"Mo Fẹ́, Circle",want-circle-m.mp3,want-circle-f.mp3,mo-fe-circle.mp3
+yoruba,Yoruba,want-square,Card 20 (shape: Square),"Mo Fẹ́, Square",want-square-m.mp3,want-square-f.mp3,mo-fe-square.mp3
+yoruba,Yoruba,want-cross,Card 20 (shape: Cross),"Mo Fẹ́, Cross",want-cross-m.mp3,want-cross-f.mp3,mo-fe-cross.mp3
+yoruba,Yoruba,want-triangle,Card 20 (shape: Triangle),"Mo Fẹ́, Triangle",want-triangle-m.mp3,want-triangle-f.mp3,mo-fe-triangle.mp3
+yoruba,Yoruba,p2-2,Card 2 played - total to pick is 2,Gba Méjì,p2-2-m.mp3,p2-2-f.mp3,gba-meji.mp3
+yoruba,Yoruba,p2-4,Card 2 played - total to pick is 4,Gba Mẹ́rin,p2-4-m.mp3,p2-4-f.mp3,gba-merin.mp3
+yoruba,Yoruba,p2-6,Card 2 played - total to pick is 6,Gba Mẹ́fà,p2-6-m.mp3,p2-6-f.mp3,gba-mefa.mp3
+yoruba,Yoruba,p2-8,Card 2 played - total to pick is 8,Gba Mẹ́jọ,p2-8-m.mp3,p2-8-f.mp3,gba-mejo.mp3
+yoruba,Yoruba,p2-10,Card 2 played - total to pick is 10,Gba Mẹ́wàá,p2-10-m.mp3,p2-10-f.mp3,gba-mewaa.mp3
+yoruba,Yoruba,p2-12,Card 2 played - total to pick is 12,Gba Méjìlá,p2-12-m.mp3,p2-12-f.mp3,gba-mejila.mp3
+yoruba,Yoruba,p5-3,Card 5 played - total to pick is 3,Gba Mẹ́ta,p5-3-m.mp3,p5-3-f.mp3,gba-meta.mp3
+yoruba,Yoruba,p5-6,Card 5 played - total to pick is 6,Gba Mẹ́fà,p5-6-m.mp3,p5-6-f.mp3,gba-mefa.mp3
+yoruba,Yoruba,p5-9,Card 5 played - total to pick is 9,Gba Mẹ́sàn-án,p5-9-m.mp3,p5-9-f.mp3,gba-mesan-an.mp3
+yoruba,Yoruba,p5-12,Card 5 played - total to pick is 12,Gba Méjìlá,p5-12-m.mp3,p5-12-f.mp3,gba-mejila.mp3
+yoruba,Yoruba,win,You win / finish 1st,Mo Ti Borí,win-m.mp3,win-f.mp3,mo-ti-bori.mp3
+yoruba,Yoruba,lose,You lose,Ó Pàdánù,lose-m.mp3,lose-f.mp3,o-padanu.mp3
+hausa,Hausa,hold,Card 1 (Hold On),Dakata,hold-m.mp3,hold-f.mp3,dakata.mp3
+hausa,Hausa,susp,Card 8 (Suspension),Dakatarwa,susp-m.mp3,susp-f.mp3,dakatarwa.mp3
+hausa,Hausa,mkt,Card 14 (General Market),Kasuwa Gabaɗaya,mkt-m.mp3,mkt-f.mp3,kasuwa-gabadaya.mp3
+hausa,Hausa,last,Someone has 1 card left,Katin Ƙarshe,last-m.mp3,last-f.mp3,katin-karshe.mp3
+hausa,Hausa,want-star,Card 20 (shape: Star),"Ina So, Star",want-star-m.mp3,want-star-f.mp3,ina-so-star.mp3
+hausa,Hausa,want-circle,Card 20 (shape: Circle),"Ina So, Circle",want-circle-m.mp3,want-circle-f.mp3,ina-so-circle.mp3
+hausa,Hausa,want-square,Card 20 (shape: Square),"Ina So, Square",want-square-m.mp3,want-square-f.mp3,ina-so-square.mp3
+hausa,Hausa,want-cross,Card 20 (shape: Cross),"Ina So, Cross",want-cross-m.mp3,want-cross-f.mp3,ina-so-cross.mp3
+hausa,Hausa,want-triangle,Card 20 (shape: Triangle),"Ina So, Triangle",want-triangle-m.mp3,want-triangle-f.mp3,ina-so-triangle.mp3
+hausa,Hausa,p2-2,Card 2 played - total to pick is 2,Ɗauki Biyu,p2-2-m.mp3,p2-2-f.mp3,dauki-biyu.mp3
+hausa,Hausa,p2-4,Card 2 played - total to pick is 4,Ɗauki Huɗu,p2-4-m.mp3,p2-4-f.mp3,dauki-hudu.mp3
+hausa,Hausa,p2-6,Card 2 played - total to pick is 6,Ɗauki Shida,p2-6-m.mp3,p2-6-f.mp3,dauki-shida.mp3
+hausa,Hausa,p2-8,Card 2 played - total to pick is 8,Ɗauki Takwas,p2-8-m.mp3,p2-8-f.mp3,dauki-takwas.mp3
+hausa,Hausa,p2-10,Card 2 played - total to pick is 10,Ɗauki Goma,p2-10-m.mp3,p2-10-f.mp3,dauki-goma.mp3
+hausa,Hausa,p2-12,Card 2 played - total to pick is 12,Ɗauki Goma Sha Biyu,p2-12-m.mp3,p2-12-f.mp3,dauki-goma-sha-biyu.mp3
+hausa,Hausa,p5-3,Card 5 played - total to pick is 3,Ɗauki Uku,p5-3-m.mp3,p5-3-f.mp3,dauki-uku.mp3
+hausa,Hausa,p5-6,Card 5 played - total to pick is 6,Ɗauki Shida,p5-6-m.mp3,p5-6-f.mp3,dauki-shida.mp3
+hausa,Hausa,p5-9,Card 5 played - total to pick is 9,Ɗauki Tara,p5-9-m.mp3,p5-9-f.mp3,dauki-tara.mp3
+hausa,Hausa,p5-12,Card 5 played - total to pick is 12,Ɗauki Goma Sha Biyu,p5-12-m.mp3,p5-12-f.mp3,dauki-goma-sha-biyu.mp3
+hausa,Hausa,win,You win / finish 1st,Na Yi Nasara,win-m.mp3,win-f.mp3,na-yi-nasara.mp3
+hausa,Hausa,lose,You lose,Ka Sha Kashi,lose-m.mp3,lose-f.mp3,ka-sha-kashi.mp3
+igbo,Igbo,hold,Card 1 (Hold On),Chere,hold-m.mp3,hold-f.mp3,chere.mp3
+igbo,Igbo,susp,Card 8 (Suspension),Nkwụsị,susp-m.mp3,susp-f.mp3,nkwusi.mp3
+igbo,Igbo,mkt,Card 14 (General Market),Ahịa Izugbe,mkt-m.mp3,mkt-f.mp3,ahia-izugbe.mp3
+igbo,Igbo,last,Someone has 1 card left,Kaadị Ikpeazụ,last-m.mp3,last-f.mp3,kaadi-ikpeazu.mp3
+igbo,Igbo,want-star,Card 20 (shape: Star),"Achọrọm, Star",want-star-m.mp3,want-star-f.mp3,achorom-star.mp3
+igbo,Igbo,want-circle,Card 20 (shape: Circle),"Achọrọm, Circle",want-circle-m.mp3,want-circle-f.mp3,achorom-circle.mp3
+igbo,Igbo,want-square,Card 20 (shape: Square),"Achọrọm, Square",want-square-m.mp3,want-square-f.mp3,achorom-square.mp3
+igbo,Igbo,want-cross,Card 20 (shape: Cross),"Achọrọm, Cross",want-cross-m.mp3,want-cross-f.mp3,achorom-cross.mp3
+igbo,Igbo,want-triangle,Card 20 (shape: Triangle),"Achọrọm, Triangle",want-triangle-m.mp3,want-triangle-f.mp3,achorom-triangle.mp3
+igbo,Igbo,p2-2,Card 2 played - total to pick is 2,Were Abụọ,p2-2-m.mp3,p2-2-f.mp3,were-abuo.mp3
+igbo,Igbo,p2-4,Card 2 played - total to pick is 4,Were Anọ,p2-4-m.mp3,p2-4-f.mp3,were-ano.mp3
+igbo,Igbo,p2-6,Card 2 played - total to pick is 6,Were Isii,p2-6-m.mp3,p2-6-f.mp3,were-isii.mp3
+igbo,Igbo,p2-8,Card 2 played - total to pick is 8,Were Asatọ,p2-8-m.mp3,p2-8-f.mp3,were-asato.mp3
+igbo,Igbo,p2-10,Card 2 played - total to pick is 10,Were Iri,p2-10-m.mp3,p2-10-f.mp3,were-iri.mp3
+igbo,Igbo,p2-12,Card 2 played - total to pick is 12,Were Iri Na Abụọ,p2-12-m.mp3,p2-12-f.mp3,were-iri-na-abuo.mp3
+igbo,Igbo,p5-3,Card 5 played - total to pick is 3,Were Atọ,p5-3-m.mp3,p5-3-f.mp3,were-ato.mp3
+igbo,Igbo,p5-6,Card 5 played - total to pick is 6,Were Isii,p5-6-m.mp3,p5-6-f.mp3,were-isii.mp3
+igbo,Igbo,p5-9,Card 5 played - total to pick is 9,Were Itoolu,p5-9-m.mp3,p5-9-f.mp3,were-itoolu.mp3
+igbo,Igbo,p5-12,Card 5 played - total to pick is 12,Were Iri Na Abụọ,p5-12-m.mp3,p5-12-f.mp3,were-iri-na-abuo.mp3
+igbo,Igbo,win,You win / finish 1st,E Meri M,win-m.mp3,win-f.mp3,e-meri-m.mp3
+igbo,Igbo,lose,You lose,Ị Furu,lose-m.mp3,lose-f.mp3,i-furu.mp3
