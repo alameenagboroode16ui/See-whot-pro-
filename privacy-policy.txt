@@ -1,0 +1,51 @@
+SEE WHOT PRO - PRIVACY POLICY
+Last Updated: December 27, 2026
+
+SEE WHOT PRO is a Nigerian Whot card game for Android and iPhone. This policy explains, in simple words, what we collect and why.
+
+1. WHAT INFORMATION WE COLLECT
+We collect only what is needed to make the game work:
+• Username, Player ID and Avatar / Profile Picture.
+• Game progress: Wins, Games Played, Tournament (Big Bizabiza) results, and your Friends List.
+• Chat messages inside the game (private chats, table chat and group chats), and pictures or stories you choose to send. They are kept only so the other player can read them. We do not sell them.
+• Device information: device type, Android or iPhone, app language, and a technical device ID kept on your phone. Your IP address is used for a short time to keep the game safe and to stop spam.
+• To play online you choose a Username and a Password. We never ask for an email. We keep only a scrambled (hashed) version of your password, never the real one. Playing against the computer or Humanoid does not need an account.
+• WE DO NOT COLLECT your email address, because there is no email sign up - sign up is Username only.
+• WE DO NOT COLLECT an Advertising ID, because SEE WHOT PRO has NO ADS.
+
+2. WHAT INFORMATION WE DO NOT COLLECT
+• We do NOT collect your email, phone number, bank card, BVN, NIN or exact location.
+• We do NOT collect your contacts, or your photos or videos - unless you yourself pick a picture as your avatar, story or chat picture, or send a picture to Humanoid.
+• SEE WHOT PRO is NOT a gambling or betting game. No real money is won or lost in any game.
+• SEE WHOT PRO has NO ADS, so we do NOT share your data with advertisers.
+
+3. HOW WE USE THE INFORMATION
+• To make the game work, save your progress and show your profile.
+• To match players for Multiplayer, Private Match and Tournament (Big Bizabiza), and to build the Tournament Leaderboard (your username, avatar and tournament numbers are visible to other players).
+• To make HUMANOID play and chat better.
+• To keep the game safe, fix bugs and improve the game.
+• Payments (voices, Humanoid plans, Pro, Ultra, Sound Box, pictures and videos) are handled by Paystack. We do not see or keep your card details.
+
+4. HUMANOID
+• HUMANOID is a computer program (an AI / BOT character) inside SEE WHOT PRO. It is NOT a real person.
+• To answer you, the text of your question (and a picture, if you send one for rating, editing or making a picture) is sent to Google's Gemini AI service, and may be checked against Google Search. The answer comes back to you inside the game.
+• Chat with HUMANOID stays inside the game. We do not use it to identify you, and we do not sell it. What HUMANOID remembers about your chat (like your name or favourite things) is kept on your phone, and you can erase it with the New Chat button.
+• A picture of a page of written questions is read on your phone and is not uploaded.
+
+5. CHILDREN
+• SEE WHOT PRO is for players 13 years and older. If you are under 13, please play only with a parent's permission.
+
+6. CHAT SAFETY
+• Please do not share your real phone number, home address or password in chat.
+• You can block or report another player from their profile. Group admins can also choose that only the admin can send messages in a group.
+
+7. ACCOUNT DELETION
+• You can delete your account inside the game: Settings > Delete Account. You can also email us at laetificator@gmail.com.
+• When an account is deleted, your Username, Friends, Chats and Game Progress are removed.
+
+8. DATA SECURITY, CHANGES TO THIS POLICY AND CONTACT US
+• Data security: we use secure connections (HTTPS), passwords are stored only in scrambled form, and access to our servers is limited. Our hosting and database providers (Render and Google Firebase) store data for us. No method is 100% safe, so please keep your password private.
+• Changes: if we change this policy we will update the date below and show the new policy in the game.
+• Contact us (support only): laetificator@gmail.com
+• App Name: SEE WHOT PRO
+• Last Updated: December 27, 2026

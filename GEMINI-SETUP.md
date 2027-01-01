@@ -1,42 +1,20 @@
-# Humanoid online brain (Google Gemini + Google Search)
+# Humanoid online brain (Google Gemini) - setup
 
-Humanoid answers maths, health, food, trading, capitals, school and more **offline**. For everything else - who-is questions, news, live events, other languages - it searches online as long as the phone has internet.
+1. Get a key at https://aistudio.google.com/apikey
+2. Render > your service > **Environment** > add `GEMINI_API_KEY` = your key. Save (Render redeploys). **Never put the key in GitHub or in a file.**
+3. Check: open `https://YOUR-SITE.onrender.com/api/humanoid/ping` (no Google call), or type `debug` in the Humanoid chat.
 
-## The one thing you must set - on Render
-Render > your service > **Environment** > **Add variable**
+## Models (exactly these)
+| Use | Model | Environment name |
+|---|---|---|
+| FREE user chat | `gemini-3.1-flash-lite` | `GEMINI_MODEL_31` |
+| PAID user chat (plan, Pro, Ultra) | `gemini-3.5-flash-lite` | `GEMINI_MODEL_35` |
+| Rate a picture | same chat model as the user's plan (1 chat, not an edit) | - |
+| Edit / make a picture (Nano Banana, 1K) | `gemini-nano-banana-3` | `GEMINI_MODEL_IMAGE` |
+| Image fallback (only if the line above is "not found") | `gemini-3.1-flash-image` | `GEMINI_MODEL_IMAGE_FALLBACK` |
 
-| Key (exact) | Value |
-|---|---|
-| `GEMINI_API_KEY` | your Gemini key, no spaces, no quotes |
+No 2.5 models, no 3.5 Flash, no Pro. **Check the exact image model name in Google AI Studio** - if `gemini-nano-banana-3` does not exist for your key, set `GEMINI_MODEL_IMAGE` to the right name. Image generation needs billing enabled on the key.
 
-Save - Render redeploys by itself. The key lives **only** in Render (never in a file on GitHub).
-
-## Optional settings (Render > Environment)
-| Key | What it does |
-|---|---|
-| `GEMINI_SEARCH` | Google Search is **ON by default**. Only the value `off` (or `false`, `0`, `no`) turns it off. `on`, `ON`, ` on `, `true` or leaving it out = ON. You do not need to add this at all. |
-| `GEMINI_MODEL` | Force a model to be tried first (for example `gemini-3.5-flash`). Not needed. |
-| `GEMINI_DAILY_LIMIT` | Max online questions per day for the whole app (default 3000). |
-
-## How Humanoid finds an answer (in this order)
-1. **Offline knowledge** (maths, health, food, capitals, school, ...) - instant, free.
-2. **Gemini + Google Search** through your server. Models are tried in turn: `gemini-2.5-flash`, `gemini-3.5-flash`, `gemini-flash-latest`, `gemini-2.0-flash`, `gemini-1.5-flash`, then the newest Flash models Google lists for your key. A busy model (503), a limited model (429) or a retired model (404) just moves on to the next one, and busy ones get a second chance after a moment. (Google has retired `gemini-2.0-flash` and `gemini-1.5-flash`, so they are last resorts.)
-3. **Wikipedia** (no key needed) for "who / what / where" questions, with a link to the article.
-4. A **"🔎 Search Google for this"** button - always works when the user is online.
-If the phone itself is offline, Humanoid says so and asks the user to connect.
-
-The server only uses the native Gemini API: `https://generativelanguage.googleapis.com/v1beta/...` with the header `x-goog-api-key`. No Vertex AI, no Bearer token, no OpenAI-style endpoint.
-
-## Check that it works
-Open **Chats > Humanoid** and type **debug**. It tells you in plain words: server version, key set or missing, pictures, whether Google answers, whether Google Search works, which models were tried, and what to do.
-Or open `https://YOUR-APP.onrender.com/api/humanoid/status` (once every 30 seconds).
-Real errors are also in the browser console (`[Humanoid] ...`) and in Render > Logs (`[humanoid] ...`).
-
-## Common messages
-- **HTTP 503 "high demand"** - Google's model is busy. Temporary; Humanoid already tries the other models.
-- **HTTP 401 "API key not valid"** - Render's `GEMINI_API_KEY` is wrong or was switched off.
-- **HTTP 429** - the free quota of that model is used up for now.
-- **HTTP 404** - that model is retired for your key (the next one is used automatically).
-
-## Search results and Google's rules
-When an answer used Google Search, Humanoid shows the **sources** and Google's **Search suggestions** box (Google requires it). Searched answers are not saved, so news stays fresh.
+## Cost controls
+`HUMANOID_MAX_TOKENS` (default 150 per reply), last 10 messages as history, 1-hour shared answer cache, daily token budget `HUMANOID_TOKEN_BUDGET` (default 2,000,000), per-user daily chat limits, `HUMANOID_MAX_PARALLEL` (default 6; Ultra is served first).
+`GEMINI_SEARCH=off` switches Google Search off (default on).
